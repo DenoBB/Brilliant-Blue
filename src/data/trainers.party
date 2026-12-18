@@ -270,13 +270,34 @@ Music: Male
 Double Battle: No
 AI: Check Bad Move
 
-Weedle
-Level: 6
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Morelull @ Leftovers
+Ability: Effect Spore
+Level: 12
+Bold Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Mega Drain
+- Draining Kiss
+- Ingrain
+- Confuse Ray
 
-Caterpie
-Level: 6
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Butterfree @ Focus Sash 
+Ability: Tinted Lens 
+Level: 12
+Timid Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Struggle Bug
+- Gust
+- Ominous Wind
+- Sleep Powder
+
+Dwebble @ Oran Berry
+Ability: Weak Armor
+Level: 12
+Impish Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Bug Bite
+- Rock Tomb
+- Rock Smash 
 
 === TRAINER_BUG_CATCHER_DOUG ===
 Name: DOUG
@@ -308,9 +329,34 @@ Music: Male
 Double Battle: No
 AI: Check Bad Move
 
-Weedle
-Level: 9
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Swadloon @ Focus Sash
+Ability: Swarm 
+Level: 13
+Brave Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe 
+- Bug Bite
+- Razor Leaf
+- Sticky Web 
+
+Panpour @ Mystic Water
+Ability: Torrent
+Level: 13
+Timid Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe 
+- Water Pulse
+- Icy Wind
+- Tickle 
+- Rain Dance
+
+Dolliv @ Metronome
+Ability: Seed Sower 
+Level: 13
+Modest Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe 
+- Echoed Voice
+- Sing
+- Mega Drain
+- Leech Seed
 
 === TRAINER_BUG_CATCHER_COLTON ===
 Name: COLTON
@@ -1002,18 +1048,71 @@ Music: Male
 Double Battle: No
 AI: Check Bad Move
 
-Geodude
-Level: 10
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Tackle
-- Defense Curl
+Boldore @ Lum Berry
+Ability: Sturdy
+Level: 15
+Adamant Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe 
+- Rock Tomb
+- Rock Smash
+- Curse
 
-Sandshrew
-Level: 11
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Scratch
-- Defense Curl
-- Sand Attack
+Tyrunt @ Muscle Band 
+Ability: Strong Jaw 
+Level: 15
+Jolly Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe 
+- Bite
+- Thunder Fang
+- Rock Tomb
+
+Sandshrew @ Rindo Berry
+Ability: Sand Rush
+Level: 15
+Adamant Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe 
+- Bulldoze
+- Rock Tomb
+- Rock Smash
+- Sleep Talk 
+
+=== TRAINER_CAMPER_BETH ===
+Name: BETH
+Class: Camper
+Pic: Camper
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Check Bad Move
+
+Noibat @ Wise Glasses
+Ability: Infiltrator
+Level: 15
+Modest Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe 
+- Dragon Breath
+- Gust
+- Mega Drain
+- U-turn 
+
+Golett @ Berry Juice
+Ability: No Guard
+Level: 15
+Impish Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe 
+- Shadow Sneak 
+- Bulldoze 
+- Rock Tomb 
+- Thunder Punch
+
+Amaura @ Never-melt Ice
+Ability: Refrigerate
+Level: 15
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe 
+- Echoed Voice
+- Ancient Power
+- Thunder Wave
+- Encore
 
 === TRAINER_CAMPER_SHANE ===
 Name: SHANE
@@ -4687,10 +4786,10 @@ Music: Male
 Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability
 
-Squirtle
+Totodile
 Level: 5
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Tackle
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Scratch
 - Tail Whip
 
 === TRAINER_RIVAL_OAKS_LAB_BULBASAUR ===
@@ -4702,9 +4801,9 @@ Music: Male
 Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability
 
-Bulbasaur
+Chikorita
 Level: 5
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Tackle
 - Growl
 
@@ -4717,11 +4816,11 @@ Music: Male
 Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability
 
-Charmander
+Tepig
 Level: 5
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Scratch
-- Growl
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Tackle
+- Tail Whip
 
 === TRAINER_RIVAL_ROUTE22_EARLY_SQUIRTLE ===
 Name: TERRY
@@ -9745,43 +9844,80 @@ Ekans
 Level: 5
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-=== TRAINER_BUG_CATCHER_ANTHONY ===
+=== TRAINER_YOUNGSTER_ANTHONY ===
 Name: ANTHONY
-Class: Bug Catcher
-Pic: Bug Catcher
+Class: Youngster
+Pic: Youngster
 Gender: Male
 Music: Male
 Double Battle: No
 AI: Check Bad Move
 
-Caterpie
-Level: 7
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Drowzee @ Twisted Spoon
+Ability: Insomnia
+Level: 13
+Relaxed Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Psybeam
+- Thunder Wave
+- Shock Wave
+- Barrier
 
-Caterpie
-Level: 8
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Dewpider @ Lum Berry
+Ability: Water Bubble
+Level: 12
+Bold Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Struggle Bug
+- Infestation
+- Chilling Water
+- Icy Wind
 
-=== TRAINER_BUG_CATCHER_CHARLIE ===
+Foongus @ Berry Juice
+Ability: Effect Spore
+Level: 13
+Bold Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Mega Drain
+- Clear Smog
+- Foul Play
+- Synthesis
+
+=== TRAINER_HIKER_CHARLIE ===
 Name: CHARLIE
-Class: Bug Catcher
-Pic: Bug Catcher
+Class: Hiker
+Pic: Hiker
 Gender: Male
 Music: Male
 Double Battle: No
 AI: Check Bad Move
 
-Metapod
-Level: 7
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Aron @ Custap Berry
+Ability: Sturdy
+Level: 13
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe 
+- Metal Claw
+- Rock Tomb
+- Roar
+- Endeavor
 
-Caterpie
-Level: 7
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Numel @ Passho Berry
+Ability: Simple 
+Level: 13
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe 
+- Flame Charge
+- Bulldoze
+- Ancient Power
+- Rock Smash 
 
-Metapod
-Level: 7
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Wooper @ Expert Belt
+Ability: Water Absorb
+Level: 13
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe 
+- Waterfall
+- Stomping Tantrum 
+- Body Slam
+- Substitute
 
 === TRAINER_TWINS_ELI_ANNE_2 ===
 Name: ELI & ANNE

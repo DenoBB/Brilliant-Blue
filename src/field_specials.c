@@ -1736,9 +1736,9 @@ void ForcePlayerToStartSurfing(void)
 }
 
 static const enum Species sStarterSpecies[] = {
-    SPECIES_BULBASAUR,
-    SPECIES_SQUIRTLE,
-    SPECIES_CHARMANDER
+    SPECIES_CHIKORITA,
+    SPECIES_TOTODILE,
+    SPECIES_TEPIG
 };
 
 static enum Species GetStarterSpeciesById(u16 idx)
